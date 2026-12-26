@@ -188,21 +188,91 @@
   }
 
   /* ------------------------------------------------------------ 筛选与列表 */
+  function haystack(d) {
+    return [d.name, d.raw, d.cuisine, d.protein, d.region, d.en, d.sub,
+      (d.ingredients || []).map(g => (g.items || []).map(i => i.n).join(' ')).join(' ')]
+      .join(' ').toLowerCase();
+  }
+
+  function queryMatches(d, q) {
+    q = String(q || '').trim().toLowerCase();
+    return !q || haystack(d).includes(q);
+  }
+
   function matches(d) {
     if (state.region && d.region !== state.region) return false;
     if (state.cuisine && d.cuisine !== state.cuisine) return false;
     if (state.kind && d.kind !== state.kind) return false;
     if (state.protein && d.protein !== state.protein) return false;
-    if (state.q) {
-      const q = state.q.trim().toLowerCase();
-      if (q) {
-        const hay = [d.name, d.raw, d.cuisine, d.protein, d.region, d.en, d.sub,
-          (d.ingredients || []).map(g => (g.items || []).map(i => i.n).join(' ')).join(' ')]
-          .join(' ').toLowerCase();
-        if (!hay.includes(q)) return false;
+    if (state.q && !queryMatches(d, state.q)) return false;
+    return true;
+  }
+
+  /* 搜索栏下方的结果面板 */
+  let spIndex = -1;
+  const SEARCH_PANEL_MAX = 8;
+  function searchResults() {
+    const q = state.q.trim();
+    if (!q) return [];
+    return DISHES.filter(d => d.level !== 'note' && queryMatches(d, q))
+      .sort((a, b) => (b.level === 'full' ? 1 : 0) - (a.level === 'full' ? 1 : 0));
+  }
+
+  function hideSearchPanel() {
+    const panel = $('#searchPanel');
+    if (!panel) return;
+    panel.hidden = true;
+    panel.innerHTML = '';
+    spIndex = -1;
+    const inp = $('#searchInput');
+    if (inp) inp.setAttribute('aria-expanded', 'false');
+  }
+
+  function renderSearchPanel() {
+    const panel = $('#searchPanel');
+    const inp = $('#searchInput');
+    if (!panel || !inp) return;
+    const q = state.q.trim();
+    if (!q) { hideSearchPanel(); return; }
+
+    const list = searchResults();
+    const shown = list.slice(0, SEARCH_PANEL_MAX);
+    spIndex = -1;
+
+    let html = `<div class="sp-head"><b>搜到 ${list.length} 道菜谱</b><span>点一下直接看菜谱</span></div>`;
+    if (!shown.length) {
+      html = `<div class="sp-head"><b>没有找到“${esc(q)}”</b></div>
+        <div class="sp-empty">换个词试试，比如 <b>牛腩</b>、<b>豆腐</b>、<b>虾</b>，或者只输入一个字。</div>`;
+    } else {
+      html += shown.map((d, i) => `
+        <button type="button" class="sp-item" role="option" data-idx="${i}" data-id="${esc(d.id)}">
+          <span class="sp-name">
+            <span class="sp-idx">NO.${String(i + 1).padStart(2, '0')}</span>
+            ${esc(d.name)}
+            ${d.level === 'full' ? '<span class="sp-badge">精编</span>' : ''}
+          </span>
+          <span class="sp-meta">${esc(d.cuisine)} · ${esc(d.kind)} · ${esc(d.protein)}${d.time ? ' · ' + esc(d.time) : ''}</span>
+        </button>`).join('');
+      html += `<button type="button" class="sp-all" data-all="1">查看全部 ${list.length} 道（在下方菜谱库中）↓</button>`;
+      if (list.length > shown.length) {
+        html = html.replace('点一下直接看菜谱', `显示前 ${shown.length} 道，共 ${list.length} 道`);
       }
     }
-    return true;
+    panel.innerHTML = html;
+    panel.hidden = false;
+    inp.setAttribute('aria-expanded', 'true');
+    panel.querySelectorAll('.sp-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const d = shown[Number(btn.dataset.idx)];
+        if (d) { hideSearchPanel(); openDish(d); }
+      });
+    });
+    const all = panel.querySelector('.sp-all');
+    if (all) all.addEventListener('click', () => {
+      hideSearchPanel();
+      const lib = document.getElementById('library');
+      if (lib) lib.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   }
 
   function renderGrid() {
@@ -293,6 +363,7 @@
     renderTaxonomy();
     renderGrid();
     renderActiveFilters();
+    renderSearchPanel();
   }
 
   /* ------------------------------------------------------------ 详情 */
@@ -417,6 +488,31 @@
       state.q = input.value;
       renderAll();
     }, 140);
+  });
+  input.addEventListener('focus', () => {
+    if (state.q.trim()) renderSearchPanel();
+  });
+  input.addEventListener('keydown', (e) => {
+    const panel = $('#searchPanel');
+    if (!panel || panel.hidden) return;
+    const items = [...panel.querySelectorAll('.sp-item')];
+    if (e.key === 'Escape') { hideSearchPanel(); return; }
+    if (!items.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      spIndex = e.key === 'ArrowDown'
+        ? (spIndex + 1) % items.length
+        : (spIndex - 1 + items.length) % items.length;
+      items.forEach((b, i) => b.classList.toggle('active', i === spIndex));
+      items[spIndex].scrollIntoView({ block: 'nearest' });
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      const target = spIndex >= 0 ? items[spIndex] : items[0];
+      if (target) target.click();
+    }
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.search-wrap')) hideSearchPanel();
   });
 
   renderAll();
