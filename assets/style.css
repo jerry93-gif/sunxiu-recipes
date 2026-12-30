@@ -310,6 +310,10 @@ svg{ fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; str
 .tag.tag-kind-荤{ border-color:rgba(168,53,42,.3); color:var(--red); }
 .tag.tag-kind-素{ border-color:rgba(61,97,83,.3); color:var(--jade); }
 .tag.tag-kind-甜饮{ border-color:rgba(169,134,60,.4); color:var(--gold); }
+.tag.tag-diet{
+  border-color:rgba(61,97,83,.45); color:var(--jade); background:rgba(61,97,83,.06);
+  cursor:pointer;
+}
 .badge-full{
   position:absolute; top:-1px; right:-1px;
   background:var(--red); color:#fff9ee; font-size:10px; letter-spacing:.12em;

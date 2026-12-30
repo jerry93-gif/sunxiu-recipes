@@ -12,7 +12,9 @@
     region: null,
     cuisine: null,
     kind: null,
-    protein: null
+    protein: null,
+    lowNa: false,
+    lowFat: false
   };
 
   const $ = (sel, root) => (root || document).querySelector(sel);
@@ -68,6 +70,8 @@
         <span class="tag tag-kind-${esc(d.kind)}">${esc(d.kind)} · ${esc(d.protein)}</span>
         <span class="tag">${esc(d.time)}</span>
         <span class="tag">${esc(d.difficulty)}</span>
+        ${d.lowNa ? '<span class="tag tag-diet">低钠</span>' : ''}
+        ${d.lowFat ? '<span class="tag tag-diet">低脂</span>' : ''}
         <span class="fgo">开始做 →</span>
       </div>`;
     card.addEventListener('click', () => openDish(d));
@@ -168,6 +172,28 @@
       group.appendChild(chips);
       kindWrap.appendChild(group);
     });
+
+    const dietWrap = $('#taxDiet');
+    if (dietWrap) {
+      dietWrap.innerHTML = '';
+      const group = el('div', 'tax-group');
+      const head = el('div', 'tax-group-title');
+      head.innerHTML = `健康标签 <span style="color:var(--ink-3);letter-spacing:.06em">按配料表粗筛</span>`;
+      group.appendChild(head);
+      const chips = el('div', 'chips');
+      const defs = [
+        ['lowNa', '低钠', '≤600mg 钠'],
+        ['lowFat', '低脂', '≤10g 脂']
+      ];
+      defs.forEach(([k, label, hint]) => {
+        const n = fulls.filter(d => d[k]).length;
+        const b = chip(label, hint, n, !!state[k], 'jade', () => toggle(k, k));
+        b.title = (k === 'lowNa' ? '无重咸调料，每份估算钠 ≤600mg' : '非油炸、主料不肥，每份估算脂肪 ≤10g') + '（按配料表粗筛，仅供参考）';
+        chips.appendChild(b);
+      });
+      group.appendChild(chips);
+      dietWrap.appendChild(group);
+    }
   }
 
   function toggle(key, value, alsoRegion) {
@@ -183,6 +209,8 @@
       if (state.kind !== '荤' && state.kind !== '素') state.protein = null;
     } else if (key === 'protein') {
       state.protein = state.protein === value ? null : value;
+    } else if (key === 'lowNa' || key === 'lowFat') {
+      state[key] = !state[key];
     }
     renderAll();
   }
@@ -204,6 +232,8 @@
     if (state.cuisine && d.cuisine !== state.cuisine) return false;
     if (state.kind && d.kind !== state.kind) return false;
     if (state.protein && d.protein !== state.protein) return false;
+    if (state.lowNa && !d.lowNa) return false;
+    if (state.lowFat && !d.lowFat) return false;
     if (state.q && !queryMatches(d, state.q)) return false;
     return true;
   }
@@ -251,7 +281,7 @@
             ${esc(d.name)}
             ${d.level === 'full' ? '<span class="sp-badge">精编</span>' : ''}
           </span>
-          <span class="sp-meta">${esc(d.cuisine)} · ${esc(d.kind)} · ${esc(d.protein)}${d.time ? ' · ' + esc(d.time) : ''}</span>
+          <span class="sp-meta">${esc(d.cuisine)} · ${esc(d.kind)} · ${esc(d.protein)}${d.time ? ' · ' + esc(d.time) : ''}${d.lowNa ? ' · 低钠' : ''}${d.lowFat ? ' · 低脂' : ''}</span>
         </button>`).join('');
       html += `<button type="button" class="sp-all" data-all="1">查看全部 ${list.length} 道（在下方菜谱库中）↓</button>`;
       if (list.length > shown.length) {
@@ -289,8 +319,10 @@
       const tags = [
         `<span class="tag tag-region" data-f="cuisine" data-v="${esc(d.cuisine)}">${esc(d.cuisine)}</span>`,
         `<span class="tag tag-kind-${esc(d.kind)}" data-f="protein" data-v="${esc(d.protein)}">${esc(d.kind)} · ${esc(d.protein)}</span>`,
-        d.time ? `<span class="tag">${esc(d.time)}</span>` : ''
-      ].join('');
+        d.time ? `<span class="tag">${esc(d.time)}</span>` : '',
+        d.lowNa ? '<span class="tag tag-diet" data-f="lowNa" data-v="lowNa">低钠</span>' : '',
+        d.lowFat ? '<span class="tag tag-diet" data-f="lowFat" data-v="lowFat">低脂</span>' : ''
+      ].filter(Boolean).join('');
       card.innerHTML = `
         ${d.level === 'full' ? '<span class="badge-full">精编</span>' : ''}
         <div class="card-top">
@@ -329,7 +361,9 @@
       ['region', state.region],
       ['cuisine', state.cuisine],
       ['kind', state.kind],
-      ['protein', state.protein]
+      ['protein', state.protein],
+      ['lowNa', state.lowNa ? '低钠' : null],
+      ['lowFat', state.lowFat ? '低脂' : null]
     ].filter(([, v]) => v);
 
     if (!items.length && !state.q) return;
@@ -353,6 +387,7 @@
     clear.textContent = '清空全部';
     clear.addEventListener('click', () => {
       state.region = state.cuisine = state.kind = state.protein = null;
+      state.lowNa = state.lowFat = false;
       state.q = ''; $('#searchInput').value = '';
       renderAll();
     });
@@ -426,6 +461,8 @@
           <span class="meta-item">用时　<b>${esc(d.time || '—')}</b></span>
           <span class="meta-item">份量　<b>${esc(d.servings || '—')}</b></span>
           <span class="meta-item">难度　<b>${esc(d.difficulty || '—')}</b></span>
+          ${d.lowNa ? '<span class="meta-item">健康　<b>低钠</b></span>' : ''}
+          ${d.lowFat ? '<span class="meta-item">健康　<b>低脂</b></span>' : ''}
         </div>
       </header>
       <div class="sheet-body">

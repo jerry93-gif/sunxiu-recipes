@@ -123,7 +123,9 @@ window.RECIPE_DATA = {
     "美式·烘焙",
     "荤",
     "羊肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6af153da0000000034020e5a",
@@ -243,7 +245,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6aeb46a6000000000e026b21",
@@ -360,7 +364,9 @@ window.RECIPE_DATA = {
     "川菜",
     "素",
     "豆制品"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6ae35f0a000000003b004b41",
@@ -493,7 +499,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "692d973f000000001e00f9ee",
@@ -597,7 +605,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "695e7b04000000001a02b440",
@@ -714,7 +724,9 @@ window.RECIPE_DATA = {
     "赣菜",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "697efab1000000002801e636",
@@ -851,7 +863,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6ac710e600000000180105be",
@@ -955,7 +969,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6ad5e9bb0000000027036138",
@@ -1065,7 +1081,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6adaff0c000000002b01f87c",
@@ -1173,7 +1191,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68416b8d000000002001c787",
@@ -1298,7 +1318,9 @@ window.RECIPE_DATA = {
     "日韩料理",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6acb839a000000001402d887",
@@ -1403,7 +1425,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6ad1f91a000000001403b985",
@@ -1487,7 +1511,9 @@ window.RECIPE_DATA = {
     "甜点·烘焙",
     "甜饮",
     "烘焙甜点"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6aafac84000000002802b5e9",
@@ -1583,7 +1609,9 @@ window.RECIPE_DATA = {
     "甜点·烘焙",
     "甜饮",
     "烘焙甜点"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6acdac7200000000120399e5",
@@ -1671,7 +1699,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6aca0673000000001403b513",
@@ -1760,7 +1790,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6aaa3c34000000002a02d6e6",
@@ -1844,7 +1876,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6ac72dae000000001303cc60",
@@ -1952,7 +1986,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6ac8a1d700000000130199c4",
@@ -2097,7 +2133,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6ab6713e0000000013018f8a",
@@ -2210,7 +2248,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6ac61ad3000000001c02eaea",
@@ -2318,7 +2358,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6ac77b4e000000001402e55d",
@@ -2452,7 +2494,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "67ff63d7000000000901458f",
@@ -2582,7 +2626,9 @@ window.RECIPE_DATA = {
     "美式·烘焙",
     "荤",
     "羊肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6abe40e8000000000b006cae",
@@ -2680,7 +2726,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "羊肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a9e32c1000000001203c5c4",
@@ -2790,7 +2838,9 @@ window.RECIPE_DATA = {
     "客家菜",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6852d485000000002201fef6",
@@ -2902,7 +2952,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6ab4b979000000001801848f",
@@ -3014,7 +3066,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6ab8db13000000000a022d29",
@@ -3115,7 +3169,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6aa35c210000000011034cff",
@@ -3278,7 +3334,9 @@ window.RECIPE_DATA = {
     "美式·烘焙",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6ab3737f000000001b023c0d",
@@ -3379,7 +3437,9 @@ window.RECIPE_DATA = {
     "甜点·烘焙",
     "甜饮",
     "烘焙甜点"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6ab398ea0000000014030fbd",
@@ -3488,7 +3548,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a926b7e0000000025011467",
@@ -3608,7 +3670,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6aa121fe0000000028039569",
@@ -3714,7 +3778,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "菌菇类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6a9b7d980000000026017e43",
@@ -3836,7 +3902,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6941225f000000001f004571",
@@ -3931,7 +3999,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69c3be36000000001f000f2e",
@@ -4037,7 +4107,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a7e91470000000028002a85",
@@ -4158,7 +4230,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a293af0000000002200a4ca",
@@ -4263,7 +4337,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6822cd6c0000000003039aba",
@@ -4363,7 +4439,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a8815a000000000320305be",
@@ -4475,7 +4553,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69042b95000000000501253d",
@@ -4584,7 +4664,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "素",
     "豆制品"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6a85986e0000000028006ede",
@@ -4718,7 +4800,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a7c61b5000000002403da40",
@@ -4832,7 +4916,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a7d34450000000006004a07",
@@ -4931,7 +5017,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a719322000000003303014b",
@@ -5052,7 +5140,9 @@ window.RECIPE_DATA = {
     "面食 · 主食",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a686b68000000000103179d",
@@ -5165,7 +5255,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68a2dae0000000001d013a10",
@@ -5283,7 +5375,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "692ab7ad000000001e02cdc5",
@@ -5404,7 +5498,9 @@ window.RECIPE_DATA = {
     "湘菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a465ae50000000007025597",
@@ -5504,7 +5600,9 @@ window.RECIPE_DATA = {
     "甜点·烘焙",
     "甜饮",
     "烘焙甜点"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6a4790a2000000001101ffa2",
@@ -5637,7 +5735,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6a3e397e00000000080274e1",
@@ -5763,7 +5863,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6a45f6de00000000060360fb",
@@ -5873,7 +5975,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a3d1623000000001603f8fc",
@@ -5973,7 +6077,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6a3a4a240000000016025e1e",
@@ -6082,7 +6188,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6a3cce1f000000002201b11e",
@@ -6195,7 +6303,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a3c7f64000000001603cae9",
@@ -6296,7 +6406,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a33dfc0000000001702da46",
@@ -6421,7 +6533,9 @@ window.RECIPE_DATA = {
     "面食 · 主食",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68109240000000000b0168c1",
@@ -6541,7 +6655,9 @@ window.RECIPE_DATA = {
     "湘菜",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "692811c4000000001e003a1c",
@@ -6659,7 +6775,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "690371ad0000000004005328",
@@ -6780,7 +6898,9 @@ window.RECIPE_DATA = {
     "赣菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68ce6c40000000001300b931",
@@ -6890,7 +7010,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "66681569000000001c034225",
@@ -7024,7 +7146,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "65d00c5d000000000b00faef",
@@ -7122,7 +7246,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "69ecbba0000000001a037b40",
@@ -7224,7 +7350,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a1ef8d0000000002201a62d",
@@ -7374,7 +7502,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68f35e3e00000000070236a1",
@@ -7520,7 +7650,9 @@ window.RECIPE_DATA = {
     "泰式·东南亚",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a16a98900000000070263fa",
@@ -7661,7 +7793,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a1c1ff40000000007022acd",
@@ -7778,7 +7912,9 @@ window.RECIPE_DATA = {
     "面食 · 主食",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69d0ef5c000000001a02a591",
@@ -7883,7 +8019,9 @@ window.RECIPE_DATA = {
     "日韩料理",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "693ba707000000001e0243f1",
@@ -8015,7 +8153,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68bd3c5c000000001d00fb3c",
@@ -8145,7 +8285,9 @@ window.RECIPE_DATA = {
     "东北·华北",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69748ce90000000021028078",
@@ -8247,7 +8389,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a1615fa000000003503a61c",
@@ -8381,7 +8525,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a10051800000000060222cc",
@@ -8490,7 +8636,9 @@ window.RECIPE_DATA = {
     "川菜",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "697727de000000002103f40e",
@@ -8606,7 +8754,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68d49a69000000001301ad38",
@@ -8741,7 +8891,9 @@ window.RECIPE_DATA = {
     "东北·华北",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "666d2309000000000d00caea",
@@ -8857,7 +9009,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6846c4c800000000120049aa",
@@ -9011,7 +9165,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "67efe21c0000000009015dbb",
@@ -9124,7 +9280,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "680b87ac000000001a006ada",
@@ -9237,7 +9395,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "69e2476f000000001a023494",
@@ -9411,7 +9571,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a0d826500000000370350e9",
@@ -9511,7 +9673,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "67c98e68000000001203e6b0",
@@ -9633,7 +9797,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6a01c4fb000000003501c40c",
@@ -9770,7 +9936,9 @@ window.RECIPE_DATA = {
     "赣菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6a0ac058000000003601ab1a",
@@ -9863,7 +10031,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6811729c000000002202a834",
@@ -9988,7 +10158,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "677cea9900000000010001e2",
@@ -10106,7 +10278,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6a0048cc0000000008025acf",
@@ -10245,7 +10419,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69fee64f000000003501c5b2",
@@ -10346,7 +10522,9 @@ window.RECIPE_DATA = {
     "湘菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "69f7467b000000001f0008ff",
@@ -10464,7 +10642,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "686556570000000012022ac6",
@@ -10597,7 +10777,9 @@ window.RECIPE_DATA = {
     "泰式·东南亚",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "67bc63cb00000000060395f6",
@@ -10722,7 +10904,9 @@ window.RECIPE_DATA = {
     "泰式·东南亚",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "68c131b9000000001d021972",
@@ -10839,7 +11023,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69b141cd000000002603cf62",
@@ -10956,7 +11142,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "65e470b4000000000102bc0c",
@@ -11062,7 +11250,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "67c57573000000000b014346",
@@ -11161,7 +11351,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "69cf90790000000022028b4e",
@@ -11261,7 +11453,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "69e051f700000000210132f8",
@@ -11374,7 +11568,9 @@ window.RECIPE_DATA = {
     "面食 · 主食",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69c914600000000023013602",
@@ -11462,7 +11658,9 @@ window.RECIPE_DATA = {
     "湘菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69df22a1000000002102d669",
@@ -11571,7 +11769,9 @@ window.RECIPE_DATA = {
     "面食 · 主食",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "69cf2a38000000001a0292d0",
@@ -11688,7 +11888,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69ccf347000000001a02df93",
@@ -11797,7 +11999,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "675006900000000006016d4a",
@@ -11906,7 +12110,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "66d566f6000000001d03883c",
@@ -12041,7 +12247,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69b5553a000000002200f082",
@@ -12184,7 +12392,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "681c9fc6000000001101fa25",
@@ -12298,7 +12508,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69906dfb00000000150212b9",
@@ -12433,7 +12645,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "面食主食"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "699d35d0000000000a03ef39",
@@ -12542,7 +12756,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "697c52cb000000002103da97",
@@ -12659,7 +12875,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69760466000000000903815c",
@@ -12776,7 +12994,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "67c03bb80000000029028ba1",
@@ -12901,7 +13121,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "豆制品"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "697ad0e4000000000a02b87f",
@@ -13018,7 +13240,9 @@ window.RECIPE_DATA = {
     "湘菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69786738000000000b00b879",
@@ -13135,7 +13359,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "682af691000000000c038dff",
@@ -13228,7 +13454,9 @@ window.RECIPE_DATA = {
     "日韩料理",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "68037e79000000001200e9a3",
@@ -13349,7 +13577,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "695cebaa00000000210310fb",
@@ -13508,7 +13738,9 @@ window.RECIPE_DATA = {
     "泰式·东南亚",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "637c4cca000000000e039ffd",
@@ -13628,7 +13860,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "696f0e9a000000002102a21b",
@@ -13774,7 +14008,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "694f9240000000001f00f640",
@@ -13887,7 +14123,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "694d4851000000001f00c103",
@@ -13979,7 +14217,9 @@ window.RECIPE_DATA = {
     "甜点·烘焙",
     "甜饮",
     "烘焙甜点"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "65855c5e000000000901867f",
@@ -14097,7 +14337,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "69467d3f000000001e036d7d",
@@ -14219,7 +14461,9 @@ window.RECIPE_DATA = {
     "美式·烘焙",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68ca68860000000013028ffe",
@@ -14336,7 +14580,9 @@ window.RECIPE_DATA = {
     "美式·烘焙",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "694363d1000000001e028b3a",
@@ -14433,7 +14679,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "693a5c96000000001b0262bd",
@@ -14554,7 +14802,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "694526d4000000001d03a17a",
@@ -14670,7 +14920,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68271362000000002100735e",
@@ -14804,7 +15056,9 @@ window.RECIPE_DATA = {
     "意式·地中海",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "68b6bab9000000001c00aed0",
@@ -14950,7 +15204,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69314359000000001f00bb87",
@@ -15068,7 +15324,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6936917e000000001e001291",
@@ -15189,7 +15447,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "684fc8ee000000002100a6f9",
@@ -15302,7 +15562,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "69271a8c000000001b020d64",
@@ -15407,7 +15669,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "67c98681000000000603e017",
@@ -15524,7 +15788,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "68fb16a5000000000500100a",
@@ -15654,7 +15920,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "692581f1000000001e000477",
@@ -15767,7 +16035,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6703ec1d000000001902f910",
@@ -15881,7 +16151,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "68fc9f120000000004016f24",
@@ -15978,7 +16250,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6615ef9e000000001a00db73",
@@ -16096,7 +16370,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "65e73420000000000303573d",
@@ -16205,7 +16481,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68f21d4300000000040227cf",
@@ -16327,7 +16605,9 @@ window.RECIPE_DATA = {
     "法餐",
     "荤",
     "蛋类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68d24841000000000e023d8c",
@@ -16445,7 +16725,9 @@ window.RECIPE_DATA = {
     "云贵",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6b2184d10000000004019430",
@@ -16545,7 +16827,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6b1f602a000000000901a372",
@@ -16667,7 +16951,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "696f63640000000022009435",
@@ -16776,7 +17062,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6b191da7000000001600b7e3",
@@ -16880,7 +17168,9 @@ window.RECIPE_DATA = {
     "甜点·烘焙",
     "甜饮",
     "烘焙甜点"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": false
   },
   {
    "id": "6b16700a000000000902c4c3",
@@ -16968,7 +17258,9 @@ window.RECIPE_DATA = {
     "饮品·调酒",
     "甜饮",
     "饮品"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6b112de7000000000f029440",
@@ -17072,7 +17364,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6b06e0910000000024030401",
@@ -17185,7 +17479,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6958d45d000000001d038da4",
@@ -17305,7 +17601,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6b094efc000000002b034116",
@@ -17401,7 +17699,9 @@ window.RECIPE_DATA = {
     "西式家常",
     "荤",
     "鱼类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6b0e95d1000000002803ec6f",
@@ -17544,7 +17844,9 @@ window.RECIPE_DATA = {
     "泰式·东南亚",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6aa2951b000000002b0110a9",
@@ -17668,7 +17970,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6b0e8a56000000001f0399eb",
@@ -17784,7 +18088,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "猪肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "68c940950000000013035cff",
@@ -17900,7 +18206,9 @@ window.RECIPE_DATA = {
     "泰式·东南亚",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6b040108000000002a02be88",
@@ -18017,7 +18325,9 @@ window.RECIPE_DATA = {
     "川菜",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6abf11d100000000140033df",
@@ -18138,7 +18448,9 @@ window.RECIPE_DATA = {
     "江浙沪",
     "荤",
     "牛肉"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6aead3890000000015023307",
@@ -18274,7 +18586,9 @@ window.RECIPE_DATA = {
     "东北·华北",
     "素",
     "其他蔬菜"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6afaa306000000001802588a",
@@ -18383,7 +18697,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "根茎瓜果"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   },
   {
    "id": "6affe808000000001802e887",
@@ -18492,7 +18808,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "虾蟹贝类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": true
   },
   {
    "id": "6af43f38000000001c031e9f",
@@ -18583,7 +18901,9 @@ window.RECIPE_DATA = {
     "家常菜",
     "素",
     "其他蔬菜"
-   ]
+   ],
+   "lowNa": true,
+   "lowFat": true
   },
   {
    "id": "6b01c9cf000000002b0275e9",
@@ -18703,7 +19023,9 @@ window.RECIPE_DATA = {
     "粤菜·港式",
     "荤",
     "鸡肉·禽类"
-   ]
+   ],
+   "lowNa": false,
+   "lowFat": false
   }
  ]
 };
